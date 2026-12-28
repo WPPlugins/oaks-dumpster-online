@@ -1,0 +1,602 @@
+/*** ver 2.1.2 ***/
+/* Oaks Dumpster Online design tokens. Values match the previous hard-coded
+   styles; a site can override any of them, e.g. :root { --o4ks-accent: #c00; } */
+:root {
+    --o4ks-accent: #0073aa;
+    --o4ks-secondary: #515151;
+    --o4ks-surface: #fbfbfb;
+    --o4ks-text: #333;
+    --o4ks-muted: #666;
+    --o4ks-border: #ddd;
+    --o4ks-error: #ff0000;
+    --o4ks-success: #229022;
+    --o4ks-table-head: #767676;
+    --o4ks-table-stripe: #f2f2f2;
+    --o4ks-font: 'Roboto', sans-serif;
+    --o4ks-radius: 6px;
+    --o4ks-focus-ring: rgba(0, 115, 170, 0.25);
+}
+
+.o4ks-error-msg {
+    color: var(--o4ks-error);
+    margin: 0;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+.o4ks_verify_error {
+    color: var(--o4ks-error);
+}
+
+.o4ks_verify_success {
+    color: var(--o4ks-success);
+}
+
+body .o4ks_panel-block {
+    /*max-width: 100%!important;*/
+    /*width: 100%!important;*/
+    background: var(--o4ks-surface);
+    padding: 24px;
+    border-radius: 4px;
+    /*margin: 0 !important;*/
+    font-size: 14px;
+    color: var(--o4ks-text);
+    font-family: var(--o4ks-font);
+    border: 1px solid #eee;
+    box-shadow: 0 0 5px 0 rgba(208,210,215,.5);
+    line-height: normal;
+    overflow: hidden;
+}
+
+.o4ks_label-field{
+	font-weight: 500;
+	font-size: 20px;
+	margin-bottom: 12px;
+}
+
+input.o4ks_form-input, select.o4ks_form-input {
+    display: inline-block;
+    vertical-align: middle;
+    width: 190px;
+    padding: 5px 10px;
+    outline: none;
+    outline-offset: 0;
+    background: #fff;
+	border: solid 1px var(--o4ks-border);
+	font-family: var(--o4ks-font);
+	height: 36px;
+	font-size: 14px;
+	width: 100%;
+	color:#000;
+}
+
+textarea.o4ks_form-input {
+    display: inline-block;
+    vertical-align: middle;
+    width: 100%;
+    padding: 5px 10px;
+    outline: none;
+    outline-offset: 0;
+    background: #fff;
+	border: solid 1px var(--o4ks-border);
+	font-family: var(--o4ks-font);
+	font-size: 14px;
+	color:#000;
+}
+
+input.o4ks_form-input:focus, select.o4ks_form-input:focus, textarea.o4ks_form-input:focus {
+	border: solid 1px var(--o4ks-accent);
+}
+
+.o4ks_form-button, button.o4ks_form-button, .o4ks_form-button2 {
+	background: var(--o4ks-accent);
+	border: none;
+	border-radius: 5px;
+	box-sizing: border-box;
+	color: #fff;
+	font-weight: 600;
+	line-height: normal;
+	outline: none;
+	padding: 10px 24px;
+	text-decoration: none;
+	display: inline-block;
+	vertical-align: middle;
+	font-family: var(--o4ks-font);
+	height: 36px;
+	font-size: 15px;
+	margin-right: 10px;
+	text-transform: none;
+}
+
+.o4ks_form-button2 {
+    height: 20px;
+    font-size: 8px;
+    padding: 6px 15px;
+}
+
+.o4ks_form-disabled {
+    background-color: #9d9d9d99 !important;
+}
+
+.o4ks_back-btn, button.o4ks_back-btn {
+	background: var(--o4ks-secondary);
+}
+
+.o4ks_field-row {
+	display: inline-block;
+	width: 100%;
+	margin-bottom: 14px;
+}
+
+#ui-datepicker-div.ui-widget {
+    font-family: var(--o4ks-font);
+    font-size: 14px;
+}
+
+.o4ks_field-row label {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 5px;
+	font-weight: normal;
+	color: var(--o4ks-muted);
+	font-size: 15px;
+}
+
+.o4ks_row-column {
+	margin: 0 -15px;
+	clear: both;
+	overflow: hidden
+}
+
+.o4ks_column-83 {
+    float: left;
+    width: 83.99%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.o4ks_column-77 {
+    float: left;
+    width: 77.99%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.o4ks_column-50 {
+	float: left;
+	width: 50%;
+	padding: 0 15px;
+	box-sizing: border-box;
+}
+
+.o4ks_column-33 {
+	float: left;
+	width: 33.33%;
+	padding: 0 15px;
+	box-sizing: border-box;
+}
+
+.o4ks_column-22 {
+	float: left;
+	width: 22%;
+	padding: 0 15px;
+	box-sizing: border-box;
+}
+
+.o4ks_column-16 {
+    float: left;
+    width: 16%;
+    max-width: 200px;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.o4ks_form-block {
+	margin-bottom: 20px;
+}
+
+@media screen and (max-width: 1100px) {
+    .o4ks_column-33, .o4ks_column-16, .o4ks_column-22, .o4ks_column-50, .o4ks_column-77, .o4ks_column-83 {
+    	width: 100%;
+    }
+
+    div#o4ks_review_summary_wrapper input[type="button"] {
+        float: none;
+    }
+
+    .o4ks_column-22 {
+        padding-left: 15px !important;
+    }
+
+    .o4ks_hide-mobile {
+    	display: none !important;
+    }
+
+    body .o4ks_panel-block {
+    	padding: 18px;
+    	border-radius: 0;
+    	box-shadow: none;
+    }
+}
+
+/*** review system **/
+div#o4ks_review_summary_wrapper {
+    padding: 10px;
+    max-width: 1100px;
+}
+
+div#o4ks_review_summary_wrapper .o4ks_bottom-border {
+    border-bottom: 2px dotted #aa9e9e;
+    margin: 0px;
+}
+
+div#o4ks_review_summary_wrapper .o4ks_review-spacing {
+  padding-top: 10px;
+}
+
+div#o4ks_review_summary_wrapper input[type="button"] {
+    float:right;
+}
+
+div#o4ks_review_summary_wrapper .o4ks_review_summary_label {
+    padding: 0 15px;
+}
+
+/*** POPUP cvv ***/
+[o4ks_data-popup] {
+    display    : none;
+    position   : fixed;
+    z-index    : 9999;
+    right      : 0;
+    left       : 0;
+    bottom 	 : 250px;
+    margin     : 45px auto !important;  
+    width      : 50%;
+    min-width  : 200px;
+    padding    : 15px 25px 25px;
+    background : #fff;
+    transition: box-shadow 2s;
+    box-shadow : 0 0 0 1900px hsla(220,7%,18%,0.6),
+          0 10px 30px -5px hsla(220,7%,18%,0.6);
+}
+
+[o4ks_data-popup] h2 span {
+  float : right;
+}
+
+#o4ks_pageloader {
+  background: rgba( 255, 255, 255, 0.8 );
+  display: none;
+  height: 100%;
+  position: fixed;
+  width: 100%;
+  z-index: 9999;
+}
+
+#o4ks_pageloader img {
+  left: 50%;
+  margin-left: -32px;
+  margin-top: -32px;
+  position: absolute;
+  top: 50%;
+}
+
+.o4ks_loader {
+    display: none;
+}
+
+.o4ks_availability_inner table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 16px;
+}
+
+.o4ks_availability_inner th, .o4ks_availability_inner td {
+  text-align: left;
+  padding: 8px;
+  border: 0px !important;
+  word-break: normal !important;
+}
+
+.o4ks_availability_inner tr:nth-child(even){background-color: var(--o4ks-table-stripe)}
+
+.o4ks_availability_inner th {
+  background-color: var(--o4ks-table-head);
+  color: white;
+}
+
+.o4ks_availability_inner td:hover {background-color: #f5f5f5;}
+
+@media screen and (max-width: 767px) {
+    #o4ks_availability_table {
+        padding-top: 10px !important;
+    }
+
+    .o4ks_availability_inner {
+        background-image: linear-gradient(to right, white, white), linear-gradient(to right, white, white), linear-gradient(to right, rgba(0,0,0,.25), rgba(255,255,255,0)), linear-gradient(to left, rgba(0,0,0,.25), rgba(255,255,255,0));
+        background-position: left center, right center, left center, right center;
+        background-repeat: no-repeat;
+        background-color: white;
+        background-size: 20px 100%, 20px 100%, 10px 100%, 10px 100%;
+        background-attachment: local, local, scroll, scroll;
+        overflow: auto;
+    }
+
+    .o4ks_availability_inner tr:nth-child(2n) {
+      background: none;
+    }
+
+    .o4ks_form-button, button.o4ks_form-button {
+        height: auto;
+    }
+
+    .o4ks_availability_inner td:hover {
+        background: none;
+    }
+
+    .o4ks_availability_inner table tr {
+        border-bottom: 1px solid #c2c2c2;
+    }
+}
+
+/* ---- Fields, labels and buttons ---- */
+input.o4ks_form-input, select.o4ks_form-input {
+    box-sizing: border-box;
+    height: 40px;
+    padding: 8px 12px;
+    border-radius: var(--o4ks-radius);
+}
+
+textarea.o4ks_form-input {
+    box-sizing: border-box;
+    min-height: 80px;
+    padding: 8px 12px;
+    border-radius: var(--o4ks-radius);
+}
+
+input.o4ks_form-input:focus, select.o4ks_form-input:focus, textarea.o4ks_form-input:focus {
+    border-color: var(--o4ks-accent);
+    outline: none;
+    box-shadow: 0 0 0 3px var(--o4ks-focus-ring);
+}
+
+.o4ks_field-row label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--o4ks-text);
+}
+
+.o4ks_required {
+    color: var(--o4ks-error);
+    margin-left: 2px;
+}
+
+.o4ks_form-button, button.o4ks_form-button {
+    height: auto;
+    min-height: 40px;
+    border-radius: var(--o4ks-radius);
+    cursor: pointer;
+    transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.o4ks_form-button:hover:not(:disabled) {
+    filter: brightness(0.92);
+}
+
+.o4ks_form-button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--o4ks-focus-ring);
+}
+
+.o4ks_form-button:disabled, .o4ks_form-button.o4ks_form-disabled {
+    cursor: not-allowed;
+}
+
+/* ---- Layout: give full-width rows the same side padding as the columns ---- */
+.o4ks_panel-block .column-11 {
+    box-sizing: border-box;
+    padding: 0 15px;
+}
+
+/* ---- Order summary (step 3) ---- */
+.o4ks_panel-block .o4ks_order-summary {
+    width: 100%;
+    max-width: 360px;
+    margin: 4px 0 0;
+    border: none;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.o4ks_panel-block .o4ks_order-summary th,
+.o4ks_panel-block .o4ks_order-summary td {
+    padding: 6px 0;
+    border: none;
+    background: none;
+    color: var(--o4ks-text);
+    font-weight: normal;
+    text-align: left;
+}
+
+.o4ks_panel-block .o4ks_order-summary td:last-child {
+    text-align: right;
+}
+
+.o4ks_panel-block .o4ks_order-summary .o4ks_order-summary-tax td {
+    border-bottom: 2px solid var(--o4ks-table-head);
+}
+
+.o4ks_panel-block .o4ks_order-summary .o4ks_order-summary-total th,
+.o4ks_panel-block .o4ks_order-summary .o4ks_order-summary-total td {
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* ---- CVV help popup ---- */
+[o4ks_data-popup] {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 760px;
+    top: 0;
+    bottom: auto;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    padding: 44px 16px 16px;
+    border-radius: var(--o4ks-radius);
+}
+
+[o4ks_data-popup] img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+[o4ks_data-popup] .o4ks_popup-close {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--o4ks-text);
+    font-size: 26px;
+    line-height: 36px;
+    text-align: center;
+    cursor: pointer;
+}
+
+[o4ks_data-popup] .o4ks_popup-close:hover {
+    background: #f0f0f0;
+}
+
+[o4ks_data-popup] .o4ks_popup-close:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--o4ks-focus-ring);
+}
+
+/* ---- Step progress bar ---- */
+.o4ks_panel-block .o4ks_progress {
+    margin: 0 0 20px;
+}
+
+.o4ks_panel-block .o4ks_progress-label {
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: var(--o4ks-muted);
+}
+
+.o4ks_panel-block .o4ks_progress-label strong {
+    font-weight: 600;
+    color: var(--o4ks-text);
+}
+
+.o4ks_panel-block .o4ks_progress-track {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 3px;
+    background: var(--o4ks-border);
+}
+
+.o4ks_panel-block .o4ks_progress-fill {
+    height: 100%;
+    border-radius: 3px;
+    background: var(--o4ks-accent);
+}
+
+.o4ks_progress-fill-1 { width: 20%; }
+.o4ks_progress-fill-2 { width: 40%; }
+.o4ks_progress-fill-3 { width: 60%; }
+.o4ks_progress-fill-4 { width: 80%; }
+.o4ks_progress-fill-5 { width: 100%; }
+
+/* ---- Step 5 confirmation ---- */
+.o4ks_panel-block .o4ks_confirmation {
+    max-width: 560px;
+    margin: 8px auto 0;
+    text-align: center;
+}
+
+.o4ks_panel-block .o4ks_confirmation p:empty,
+.o4ks_panel-block .o4ks_confirmation h1:empty {
+    display: none;
+}
+
+.o4ks_panel-block .o4ks_confirmation-title {
+    margin: 0 0 12px;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--o4ks-success);
+}
+
+.o4ks_panel-block .o4ks_confirmation-order {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--o4ks-text);
+}
+
+.o4ks_panel-block .o4ks_confirmation-detail {
+    margin: 0 0 4px;
+    font-size: 16px;
+    color: var(--o4ks-text);
+}
+
+.o4ks_panel-block .o4ks_confirmation-message {
+    margin: 16px 0 0;
+    font-size: 16px;
+    color: var(--o4ks-muted);
+}
+
+.o4ks_panel-block .o4ks_confirmation-error {
+    margin: 0 0 16px;
+    padding: 14px 16px;
+    border: 1px solid var(--o4ks-error);
+    border-radius: var(--o4ks-radius);
+    background: #fff5f5;
+    color: var(--o4ks-error);
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.o4ks_panel-block .o4ks_confirmation-test {
+    color: var(--o4ks-success);
+}
+
+.o4ks_panel-block.o4ks_order-failed .o4ks_progress {
+    display: none;
+}
+
+/* ---- Dropdown arrow: same chevron in every browser, with room at the edge ---- */
+select.o4ks_form-input {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding-right: 36px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23666' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px 8px;
+}
+
+select.o4ks_form-input::-ms-expand {
+    display: none;
+}
+
+select.o4ks_form-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ---- Step 4 review: smaller order summary inside the Pricing row ---- */
+.o4ks_panel-block .o4ks_order-summary.o4ks_order-summary-review {
+    max-width: 260px;
+    font-size: 14px;
+    color: var(--o4ks-muted);
+}

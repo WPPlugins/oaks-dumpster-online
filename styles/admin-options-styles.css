@@ -1,0 +1,14 @@
+#toplevel_page_oaks-dumpster-online img {
+	padding: 2px 0 0 0!important;
+    opacity: .8!important;
+}
+
+#o4ks_setting_logo_div > img {
+	max-width: 100px;
+}
+
+#o4ks_setting_form select, 
+#o4ks_setting_form input[type=text],
+#o4ks_setting_form input[type=password] {
+	min-width: 11.5rem;
+}
